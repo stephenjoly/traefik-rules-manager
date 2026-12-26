@@ -1,10 +1,6 @@
-# Docs Directory Context
+# Project references
 
-This directory holds long-form project documentation that does not need to live at the repository root.
-
-Contents:
-- Deployment and readiness reports
-- Checklists and analysis documents
-- Attribution and guideline material
-
-Keep user-facing entry points in the root when appropriate, especially `README.md`, `agents.md`, and `context.md`.
+[Local setup and API access](../README.md) describe the running application.
+The live API schema comes from `server/openapi.js`.
+[Original design](archive/original-design.md) records earlier tradeoffs and
+proposed features. Its deployment examples and implementation status are historical.

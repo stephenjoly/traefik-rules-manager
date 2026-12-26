@@ -1,3 +1,5 @@
+> Archived design. Use the current README and server code for operations.
+
 # Traefik Rules Manager (TRM) - Technical Context
 
 ## Project Overview
